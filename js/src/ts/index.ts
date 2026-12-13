@@ -197,9 +197,9 @@ export class SpadayDiff extends HTMLElement {
     try {
       let source;
       if (this.#patch !== null) {
-        this.#parsed ??= parsePatchFiles(this.#patch, undefined, true).flatMap(
-          (patch) => patch.files,
-        );
+        this.#parsed ??= parsePatchFiles(this.#patch, {
+          throwOnError: true,
+        }).flatMap((patch) => patch.files);
         const fileDiff = this.#parsed[this.#patchFile];
         if (!Number.isInteger(this.#patchFile) || !fileDiff)
           throw new Error("patch_file must select a file in the patch");

@@ -41,7 +41,7 @@
     "watch": "nodemon --watch src -e ts,css,html --exec \"pnpm build:debug\""
   },
   "dependencies": {
-    "@pierre/diffs": "1.6.1"
+    "@pierre/diffs": "1.7.3"
   },
   "devDependencies": {
     "@playwright/test": "^1.65.1",

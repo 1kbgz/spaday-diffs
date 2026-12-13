@@ -59,4 +59,4 @@ Tokens control viewer chrome and diff colors; syntax colors come from the select
 ## Runtime requirements
 
 Python 3.11+, spaday 0.12+, and a modern browser with CSS `light-dark()` support.
-The wheel includes Pierre Diffs 1.5.2 and its browser assets. The example additionally uses transports, Pydantic, Starlette, and Uvicorn.
+The wheel includes Pierre Diffs 1.7.3 and its browser assets. The example additionally uses transports, Pydantic, Starlette, and Uvicorn.
