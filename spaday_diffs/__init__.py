@@ -5,7 +5,7 @@ from spaday import ComponentPackage, Token
 
 from .components import SpadayDiff
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 _VERSIONS = Path(__file__).parent / "extension" / "versions.json"
 
